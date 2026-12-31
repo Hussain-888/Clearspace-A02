@@ -1,0 +1,22 @@
+[
+  {
+    "method": "Name only",
+    "correct": 48,
+    "total": 77,
+    "recommended": 42,
+    "unsafe": 29,
+    "blocked": 0,
+    "accuracy": 62.34,
+    "files": 82
+  },
+  {
+    "method": "Agent",
+    "correct": 77,
+    "total": 77,
+    "recommended": 13,
+    "unsafe": 0,
+    "blocked": 29,
+    "accuracy": 100.0,
+    "files": 82
+  }
+]

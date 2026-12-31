@@ -1,0 +1,5 @@
+PASS independent project: browser scan, cancel, move, CLI restore, identical bytes
+PASS CLI move, browser restore, original and notes intact
+PASS two-item plan, cancel, mobile width, quarantine and byte-identical restores
+PASS browser confirmed deletion on generated test folder
+PASS separate benchmark, no page exceptions
