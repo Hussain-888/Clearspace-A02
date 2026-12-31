@@ -1,0 +1,10 @@
+{
+  "first_choice": {
+    "space": "__pycache__/inventory.cpython-312.pyc",
+    "ease": "__pycache__/helper.cpython-312.pyc"
+  },
+  "blocked_move_requests": 64,
+  "quarantined": 13,
+  "restored": 13,
+  "matching_content": true
+}
