@@ -1,0 +1,18 @@
+Order total: 750
+Priority: space | npm confirmation: False
+
+Workspace A02/test_workspace
+5 files measured | 566 B inspected | 300 B eligible | 0 B in quarantine
+Same-drive quarantine releases no disk space.
+  1  RECOMMEND  __pycache__/prices.cpython-312.pyc (300 B)
+      Python cache matches prices.py. Rebuilt on import.
+      Utility 94.16/100: 70% size × 1.000 + 15% ease × 0.944 + 5% age × 0.000 + 10% local rebuild × 1
+  2  PROTECTED  inventory.py (104 B)
+      Keep original or unrecognized content
+  3  PROTECTED  notes.txt (66 B)
+      Keep original or unrecognized content
+  4  PROTECTED  orders.csv (35 B)
+      Keep original or unrecognized content
+  5  PROTECTED  prices.py (61 B)
+      Keep original or unrecognized content
+4 protected entries
