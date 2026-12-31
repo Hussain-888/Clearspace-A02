@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clearspace | Local workspace</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div><strong><svg width="25" height="25" viewBox="0 0 28 28" aria-hidden="true"><path fill="none" stroke="#9aead3" stroke-width="2.4" d="M3 9 14 3 25 9 14 15Z M3 14 14 20 25 14 M3 19 14 25 25 19"/></svg>Clearspace</strong><small>● &nbsp; Local session</small></div></header>
+<main>
+<h1>Workspace review</h1>
+<p>Select a local test project. Scanning leaves your files in place.</p>
+<section class="controls">
+<div class="fields">
+<label class="wide">Project folder<input id="folder" placeholder="Paste a full folder path"></label>
+<button id="browse">Browse…</button>
+<label>Rank by<select id="priority"><option value="space">More space</option><option value="ease">Easier rebuild</option></select></label>
+<button class="primary" id="scan">Scan folder</button>
+</div>
+<div class="fields sub"><label class="wide"><input type="checkbox" id="inactive"> I verified all npm projects are idle, backed up and have no local package edits.</label>
+<button id="sample">New test workspace</button></div>
+</section>
+<p id="notice" role="status">Use a disposable project or create a test workspace.</p>
+<div id="summary"></div>
+<nav><button id="review">Review</button><button id="cleanup">Cleanup plan</button><button id="history">Quarantine &amp; history</button><button id="compare">Benchmark</button></nav>
+<section id="panel"></section>
+<footer>Quarantine moves items on the same drive. Only permanent deletion can reclaim disk space here.</footer>
+</main>
+<dialog aria-labelledby="title"><form id="confirm"><h2 id="title"></h2><p id="detail"></p>
+<label id="warning" hidden>Type the exact phrase shown above<input id="phrase" autocomplete="off"></label>
+<div class="actions"><button type="button" id="cancel" autofocus>Cancel</button><button class="primary" id="approve">Confirm</button></div></form></dialog>
+<script src="/ui.js"></script>
+</body></html>

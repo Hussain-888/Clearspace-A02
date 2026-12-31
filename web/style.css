@@ -1,0 +1,78 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f7;color:#152f39;font:15px/1.5 system-ui,sans-serif}
+header{background:#112f39;color:white}
+header div,main{width:min(1180px,93%);margin:auto}
+header div,header strong,.fields,.actions,nav{display:flex;align-items:center;gap:12px}
+header div{justify-content:space-between;height:64px}
+header strong{font-size:21px;letter-spacing:-.6px}
+header small{color:#abebda}
+main{padding:30px 0 42px}
+h1,h2,p{margin:0 0 8px}
+h1{font-size:32px;letter-spacing:-1px}
+h2{font-size:19px;letter-spacing:-.4px}
+p,footer,small{color:#506771;overflow-wrap:anywhere}
+section,#summary>div,dialog{background:white;border:1px solid #d6e0e2;border-radius:14px;padding:22px}
+.controls{margin-top:20px}
+.fields{align-items:flex-end;flex-wrap:wrap}
+.wide{flex:1;min-width:min(280px,100%)}
+.sub{margin-top:14px;align-items:center}
+.sub label{font-weight:400}
+label,button{font-size:14px;font-weight:600}
+input,select,button{background:white;border:1px solid #b9c9ce;color:inherit;max-width:100%;border-radius:8px;padding:10px 14px;font-family:inherit;min-height:42px}
+input:not([type=checkbox]),select{width:100%;display:block;margin-top:6px;font-size:14px}
+input[type=checkbox]{min-height:auto;accent-color:#006b60;vertical-align:middle;margin:0 6px 2px 0}
+button{cursor:pointer}
+button:disabled{opacity:.45}
+button:hover,nav button.active{background:#daf2ec;color:#075b50}
+.primary,.primary:hover{background:#00695d;color:white;border-color:#00695d}
+.danger,#notice.error{color:#ad3127}
+.danger:hover{background:#fff0ef}
+#notice{color:#00695d;margin:16px 0}
+#summary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+#summary>div{padding:14px 18px}
+#summary strong,small{display:block}
+#summary strong{font-size:22px;letter-spacing:-.5px}
+nav{gap:5px;margin:18px 0 10px;flex-wrap:wrap}
+nav button{background:none;border:none}
+.filters{margin:14px 0}
+.filters input:not([type=checkbox]){width:280px}
+.filters select{width:175px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}
+th,td{padding:13px 11px;border-bottom:1px solid #e3ebec}
+th{background:#f4f7f7;font-size:13px;color:#42606a}
+td:first-child{font-family:ui-monospace,monospace;overflow-wrap:anywhere;min-width:180px;max-width:330px}
+td:nth-child(2){white-space:nowrap}
+td small{margin-top:4px}
+.tag{font-size:13px;padding:4px 10px;border-radius:20px;background:#edf2f5;color:#445a69;text-transform:capitalize}
+.tag.held,.tag.review{color:#895012;background:#fff1d6}
+.tag.restored{color:#00695d;background:#dff4ea}
+.actions{gap:8px;flex-wrap:wrap;margin-top:10px}
+td .actions{margin:0}
+footer{font-size:13px;margin-top:18px}
+dialog{color:inherit;width:min(480px,94%);box-shadow:0 16px 50px #102e3d33}
+dialog::backdrop{background:#0d273b70}
+#detail{white-space:pre-wrap}
+dialog .actions{justify-content:flex-end;margin-top:20px}
+@media(max-width:720px){#summary{grid-template-columns:1fr 1fr}section{padding:14px}nav button{padding:8px}h1{font-size:26px}.fields .wide{flex-basis:100%}}
+.planbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0;padding:15px;background:#eef8f5;border:1px solid #cee7df;border-radius:10px}
+.planbar strong{color:#075b50;font-size:17px}
+.pick{display:flex;align-items:center;gap:6px;font-weight:500;cursor:pointer;padding:5px 0}
+.pick input{width:17px;height:17px;flex:none}
+.path{overflow-wrap:anywhere;font-family:ui-monospace,monospace}
+.chosen{background:#f2faf7}
+.filters .primary{margin-left:auto}
+#detail{max-height:48vh;overflow:auto}
+button:disabled{cursor:default}
+@media(max-width:720px){
+ .planbar .wide,.filters .primary{flex-basis:100%}
+ .planbar button{flex:1}
+ .planbar .wide{min-width:0}
+ #summary>div{padding:10px}
+ #summary strong{font-size:18px}
+ .planbar ~ .scroll table,.planbar ~ .scroll tbody,.planbar ~ .scroll td,.planbar ~ .scroll tr{display:block}
+ .planbar ~ .scroll tr:first-child{display:none}
+ .planbar ~ .scroll tr{border-bottom:1px solid #d6e0e2;padding:10px}
+ .planbar ~ .scroll td{border:0;max-width:none;padding:3px}
+ .planbar ~ .scroll td:last-child:before{content:"Utility score · "}
+}
